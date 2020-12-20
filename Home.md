@@ -8,7 +8,7 @@
 
 * ## www.ssr99.xyz   可用
 
-* ## www.ssr99.top   可用
+* ## www.ssr99.today  可用
 
 * ## www.ssr99.club  可用
 
